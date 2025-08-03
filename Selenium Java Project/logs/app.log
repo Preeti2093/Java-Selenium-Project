@@ -1,0 +1,16 @@
+2025-07-24 07:17:14 [main] INFO  demoLog4J.NewLog4J - This is an information
+2025-07-24 07:17:14 [main] ERROR demoLog4J.NewLog4J - This is an error message
+2025-07-24 07:17:14 [main] WARN  demoLog4J.NewLog4J - This is an error message
+2025-07-24 07:17:14 [main] FATAL demoLog4J.NewLog4J - This is an error message
+2025-07-24 07:18:52 [main] INFO  demoLog4J.NewLog4J - This is an information
+2025-07-24 07:18:52 [main] ERROR demoLog4J.NewLog4J - This is an error message
+2025-07-24 07:18:52 [main] WARN  demoLog4J.NewLog4J - This is an error message
+2025-07-24 07:18:52 [main] FATAL demoLog4J.NewLog4J - This is an error message
+2025-07-24 07:28:28 [main] INFO  demoLog4J.NewLog4J - This is an information
+2025-07-24 07:28:28 [main] ERROR demoLog4J.NewLog4J - This is an error message
+2025-07-24 07:28:28 [main] WARN  demoLog4J.NewLog4J - This is an error message
+2025-07-24 07:28:28 [main] FATAL demoLog4J.NewLog4J - This is an error message
+2025-07-24 07:29:01 [main] INFO  demoLog4J.NewLog4J - This is an information
+2025-07-24 07:29:01 [main] ERROR demoLog4J.NewLog4J - This is an error message
+2025-07-24 07:29:01 [main] WARN  demoLog4J.NewLog4J - This is an error message
+2025-07-24 07:29:01 [main] FATAL demoLog4J.NewLog4J - This is an error message

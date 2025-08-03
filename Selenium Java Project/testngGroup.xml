@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test name="Test">
+  <groups>
+  <define name="Regression1">
+  <include name="smoke"></include></define>
+  <run>
+  <include name="AllClassTests"></include>
+  <exclude name="regression"></exclude></run>
+  </groups>    <classes>
+      <class name="testhello_preeti.TestNGGrroupDemo"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
